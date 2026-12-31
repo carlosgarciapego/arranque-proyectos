@@ -1,0 +1,18 @@
+{
+  "description": "Impide que Claude ejecute por su cuenta los tres comandos del plugin.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if grep -Eq '\"skill\": *\"([^\"]*:)?(iniciar-proyecto|auditar-subagentes|revisar-esfuerzo)\"'; then echo '{\"hookSpecificOutput\": {\"hookEventName\": \"PreToolUse\", \"permissionDecision\": \"deny\", \"permissionDecisionReason\": \"Este comando solo lo puede ejecutar el usuario. No lo intentes de otra forma: dile que escriba /iniciar-proyecto, /auditar-subagentes o /revisar-esfuerzo si lo quiere usar.\"}}'; fi",
+            "timeout": 10,
+            "onFailure": "continue"
+          }
+        ]
+      }
+    ]
+  }
+}

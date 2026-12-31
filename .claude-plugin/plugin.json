@@ -1,0 +1,10 @@
+{
+  "name": "arranque-proyectos",
+  "displayName": "Arranque de proyectos",
+  "version": "1.2.1",
+  "description": "Tres comandos manuales para Claude Code: /iniciar-proyecto deja listo un proyecto nuevo o existente (carpetas, reglas, subagentes con su modelo), /auditar-subagentes revisa los que ya tienes y /revisar-esfuerzo te dice si puedes bajar el esfuerzo o el modelo del chat.",
+  "author": { "name": "Carlos", "url": "https://github.com/carlosgarciapego" },
+  "homepage": "https://github.com/carlosgarciapego/arranque-proyectos",
+  "repository": "https://github.com/carlosgarciapego/arranque-proyectos",
+  "license": "MIT"
+}

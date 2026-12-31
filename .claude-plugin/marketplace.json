@@ -1,0 +1,12 @@
+{
+  "name": "carlosgarciapego",
+  "description": "Plugins de Carlos para Claude Code",
+  "owner": { "name": "Carlos" },
+  "plugins": [
+    {
+      "name": "arranque-proyectos",
+      "source": "./",
+      "description": "Prepara proyectos en Claude Code: entrevista, carpetas, reglas y subagentes con su modelo. Nada se crea sin tu aprobación."
+    }
+  ]
+}
